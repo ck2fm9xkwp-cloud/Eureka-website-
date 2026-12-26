@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T12:56:23.586261+00:00",
-  "evidence_as_of": "2026-12-26T12:56:19.472412+00:00",
+  "generated_at": "2026-12-26T18:50:35.000763+00:00",
+  "evidence_as_of": "2026-12-26T18:50:30.130602+00:00",
   "papers_in_vault": 680,
-  "recorded_runs": 129,
-  "complete_runs": 116,
+  "recorded_runs": 130,
+  "complete_runs": 117,
   "partial_runs": 13,
   "failed_runs": 0,
   "data_available": true,
